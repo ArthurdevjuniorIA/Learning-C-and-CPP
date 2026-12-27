@@ -1,103 +1,116 @@
-# 🚀 Jornada de Aprendizagem em C e C++
+# Jornada de Aprendizagem em C e C++
 
-Um repositório dedicado ao estudo da Linguagem C, C++ e aos fundamentos da Ciência da Computação, focado em gestão de memória, arquitetura de sistemas e algoritmos de baixo nível.
+![C](https://img.shields.io/badge/C-00599C?logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-em%20breve-lightgrey?logo=cplusplus)
+![Licença](https://img.shields.io/badge/licen%C3%A7a-MIT-green)
 
----
+Repositório de estudos em C e C++ e em fundamentos de Ciência da Computação. Registra minha evolução, da sintaxe básica à gestão de memória, estruturas de dados e programação orientada a objetos.
 
-## 🎯 Objetivos
+## Sumário
 
-- [x] Dominar os conceitos fundamentais da linguagem C (sintaxe, controlo de fluxo, funções).
-- [ ] Entender a fundo a gestão de memória (Ponteiros, Alocação Dinâmica, Stack vs. Heap).
-- [ ] Implementar estruturas de dados clássicas do zero (Listas Encadeadas, Pilhas, Filas, Árvores).
-- [ ] Transitar para C++ e explorar Programação Orientada a Objetos (POO) e a STL.
-- [ ] Compreender como o código interage diretamente com o hardware e o sistema operativo.
+- [Status](#status)
+- [Exercícios](#exercícios)
+- [Como compilar e executar](#como-compilar-e-executar)
+- [Estrutura do repositório](#estrutura-do-repositório)
+- [Roteiro de estudos](#roteiro-de-estudos)
+- [Ferramentas](#ferramentas)
+- [Referências](#referências)
+- [Autor](#autor)
+- [Licença](#licença)
 
----
+## Status
 
-## 🛠️ Tecnologias e Ferramentas
+Em andamento: **Módulo 1, Fundamentos em C**.
 
-- **Linguagens:** C (C11/C17) | C++ (C++20)
-- **Compilador:** GCC / G++ (MinGW-w64)
-- **Editor/IDE:** Visual Studio Code
-- **Ferramentas de Diagnóstico:** GDB (Debugger), Valgrind (Análise de Memória)
-- **Controlo de Versão:** Git & GitHub
+## Exercícios
 
----
+| Arquivo | Descrição | Conceitos | Plataforma |
+|---|---|---|---|
+| [`hello.c`](Conceitos%20iniciais/hello.c) | Exibe "Hello World" | Estrutura básica, `printf` | Multiplataforma |
+| [`variables.c`](Conceitos%20iniciais/variables.c) | Demonstra tipos de dados e medição de tempo | Variáveis, `if/else`, funções, `time.h` | Windows |
+| [`subtracao.c`](Conceitos%20iniciais/subtracao.c) | Lê três inteiros e subtrai o segundo do primeiro | `scanf`, operadores aritméticos | Multiplataforma |
+| [`minutos.c`](Conceitos%20iniciais/minutos.c) | Converte minutos em horas e minutos restantes | Laço `while` | Windows |
 
-## 📂 Estrutura do Repositório
+## Como compilar e executar
+
+**Pré-requisito:** GCC (no Windows, via MinGW-w64).
+
+```bash
+git clone https://github.com/ArthurdevjuniorIA/Learning-C-and-CPP.git
+cd "Learning-C-and-CPP/Conceitos iniciais"
+gcc minutos.c -o minutos
+```
+
+```bash
+# Windows (PowerShell)
+.\minutos.exe
+
+# Linux/macOS (apenas programas multiplataforma)
+./nome-do-programa
+```
+
+> `variables.c` e `minutos.c` usam `windows.h` e só compilam no Windows. `variables.c` também requer um compilador com padrão C23 (GCC 15 ou superior).
+
+## Estrutura do repositório
 
 ```text
 .
-├── 📄 README.md
-├── 📁 Conceitos iniciais/          # Sintaxe básica, variáveis, entrada/saída, operadores
-├── 📁 02-controlo-de-fluxo/        # Condicionais (if/else, switch) e laços (for, while)
-├── 📁 03-funcoes-e-escopo/         # Assinatura de funções, passagem por valor/referência
-├── 📁 04-ponteiros-e-memoria/      # Endereços RAM, ponteiros, malloc/calloc/free
-├── 📁 05-estruturas-de-dados/      # Structs, listas encadeadas, pilhas, filas
-├── 📁 06-manipulacao-de-ficheiros/ # Leitura e escrita de ficheiros (fopen, fread, fwrite)
-└── 📁 07-cpp-fundamental/         # Classes, POO, referências, templates e STL
+├── .vscode/                 # Configuração de build do VS Code
+├── Conceitos iniciais/      # Sintaxe, variáveis, entrada/saída e operadores
+├── LICENSE
+└── README.md
 ```
-## 🗺️ Roteiro de Estudos (Roadmap)
-🔹 Módulo 1: Fundamentos em C
-[ ] Sintaxe e tipos primitivos
 
-[ ] Controlo de fluxo (if, switch, for, while)
+Novos módulos (controle de fluxo, funções e escopo, ponteiros e memória, estruturas de dados) serão publicados conforme o avanço dos estudos.
 
-[ ] Funções e modularização
+## Roteiro de estudos
 
-[ ] Arrays, Strings e Matrizes
+### Módulo 1: Fundamentos em C
+- [ ] Sintaxe e tipos primitivos
+- [ ] Controle de fluxo (`if`, `switch`, `for`, `while`)
+- [ ] Funções e modularização
+- [ ] Arrays, strings e matrizes
 
-🔹 Módulo 2: Baixo Nível & Gestão de Memória
-[ ] Ponteiros e Aritmética de Ponteiros
+### Módulo 2: Baixo nível e gestão de memória
+- [ ] Ponteiros e aritmética de ponteiros
+- [ ] Stack, heap e alocação dinâmica (`malloc`, `calloc`, `realloc`, `free`)
+- [ ] Tipos estruturados (`struct`, `union`, `typedef`)
+- [ ] Manipulação de arquivos (`stdio.h`)
 
-[ ] Alocação Dinâmica de Memória (malloc, calloc, realloc, free)
+### Módulo 3: Estruturas de dados e algoritmos
+- [ ] Listas simplesmente e duplamente encadeadas
+- [ ] Pilhas e filas
+- [ ] Árvores binárias de busca
+- [ ] Algoritmos de ordenação e busca
 
-[ ] Tipos estruturados (struct, union, typedef)
+### Módulo 4: Introdução ao C++
+- [ ] Transição de C para C++ (`std::cout`, namespaces, referências)
+- [ ] Programação orientada a objetos (classes, construtores, encapsulamento)
+- [ ] Herança e polimorfismo
+- [ ] STL (`std::vector`, `std::map`, `std::string`)
 
-[ ] Manipulação de Ficheiros (stdio.h)
+## Ferramentas
 
-🔹 Módulo 3: Estruturas de Dados
-[ ] Listas Simplesmente e Duplamente Encadeadas
+- **Compilador:** GCC / G++ (MinGW-w64)
+- **Editor:** Visual Studio Code
+- **Depuração:** GDB
+- **Análise de memória:** Valgrind (Linux)
+- **Versionamento:** Git e GitHub
 
-[ ] Pilhas (Stacks) e Filas (Queues)
+## Referências
 
-[ ] Árvores Binárias de Pesquisa (BST)
+- [CS50x (Harvard)](https://cs50.harvard.edu/x/)
+- [Nand2Tetris](https://www.nand2tetris.org/)
+- *C Programming: A Modern Approach*, K. N. King
+- [*Dive into Systems*](https://diveintosystems.org/)
+- [Beej's Guide to C Programming](https://beej.us/guide/bgc/)
+- [cppreference.com](https://en.cppreference.com/)
+- [Compiler Explorer](https://godbolt.org/)
 
-[ ] Algoritmos de Ordenação e Pesquisa
+## Autor
 
-🔹 Módulo 4: Introdução ao C++
-[ ] Transição de C para C++ (std::cout, namespaces, referências)
+**Arthur Kauã**, estudante de Ciência da Computação. [GitHub](https://github.com/ArthurdevjuniorIA)
 
-[ ] Programação Orientada a Objetos (Classes, Construtores, Encapsulamento)
+## Licença
 
-[ ] Herança e Polimorfismo
-
-[ ] Biblioteca Padrão (STL: std::vector, std::map, std::string)
-## 💻 Como copilar e executar
-# Entrar na pasta do exercício
-```` bash
-cd "Conceitos iniciais"
-````
-# Compilar com o GCC gerando o executável
-```` bash
-gcc main.c -o programa
-````
-```` bash
-# Executar no Windows
-.\programa.exe
-````
-```` bash
-# Executar no Linux/macOS
-./programa
-````
-## 📚 Fontes e Materiais de Referência
-Cursos: CS50x (Harvard), Nand2Tetris.
-
-Livros: C Programming: A Modern Approach (K. N. King), Dive into Systems.
-
-Documentação & Guias: Beej's Guide to C Programming, cppreference.com.
-
-Ferramentas Online: Compiler Explorer (godbolt.org).
-
-## ✍️ Autor
-Desenvolvido por Arthur Kauã durante a jornada de aprendizagem da Ciência da Computação.
+Distribuído sob a licença MIT. Veja [LICENSE](LICENSE).
